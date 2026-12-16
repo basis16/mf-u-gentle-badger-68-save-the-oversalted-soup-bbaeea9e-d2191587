@@ -7,9 +7,11 @@
 ## About
 
 An entry for the make.fun bounty "Save the Oversalted Soup": a practical,
-under-120-word rescue plan for a vegetable soup that got too much salt, with
-guests arriving in 20 minutes. Numbered steps with real quantities and
-timings, ordinary kitchen ingredients only, and one honest line on why it
+115-word rescue plan (under the 120-word limit) for a vegetable soup that
+got too much salt, with guests arriving in 20 minutes — the timed steps
+add up to about 16 minutes, leaving slack to taste and serve. Numbered
+steps with real quantities and timings, ordinary kitchen ingredients only,
+and one honest line on why it
 works — dilution and unsalted bulk do the real fixing; acid and sugar only
 balance the taste. Nothing is thrown away: the removed salty broth is frozen
 as stock for a future pot of unsalted rice.
